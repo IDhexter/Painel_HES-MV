@@ -1,0 +1,1 @@
+Nothing needs to be ignored based on the provided file changes. The added and modified files (DashboardHealthCheck.ps1, Start-Dashboard.bat, config.json, README.md) are all source/config files that should be tracked in version control.

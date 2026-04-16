@@ -1,0 +1,10 @@
+{
+    "DashboardUrl": "http://2311prd.cloudmv.com.br:80/Painel_PRD/ACCOUNT/LOGIN_NEW.ASPX?chave=Lz60TZqzQj4P7ExDB1t4dkSLB3xGGyOfs0c9XJvPapiU2K5uKS7NSjMpfsj1W5My5Je2PHZHXtXmkqz1BfYuww%3d%3d",
+    "ChromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "HealthCheckIntervalSeconds": 60,
+    "MaxReconnectAttempts": 3,
+    "ReconnectDelaySeconds": 10,
+    "LogPath": "C:\\Logs\\DashboardHealthCheck",
+    "EnableAutoRecovery": true,
+    "MaxConsecutiveFailures": 3
+}
